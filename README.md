@@ -464,15 +464,18 @@ Another size that may even be more common than that is 9 x 3.6, which also seems
 
 ### No. 11 Blades
 
-The common x-acto knife blade
+The common x-acto knife blade.  These are only semi-standardized, many handles grip with a collet instead of the hole, but the ones that do use the hole may have trouble with the variations in hold size.
+
+As they are generally so cheap, it is probably best to buy the official manufacturer blades.
+
 
 ### Utility knife blades
 
-While this is in fact a common standard, they are a considered a *terrible* choice for a large number of applications, banned in many places because of how easy it is to hurt yourself.  
+While this is in fact a common standard, normal utility knives are a considered a *terrible* choice for a large number of applications, banned in many places because of how easy it is to hurt yourself.
 
-Dedicated concealed blade cutters are much nicer for boxes.
+Dedicated concealed blade cutters are much nicer for boxes, but I would consider smart retract utility knifes to be "the most standard".
 
-They have special utility knives that automatically retract the blade the second cutting pressure is no longer applied. While widely disliked, learning to use one may be worth it.
+Watch out, because not all "auto retract" untilty knives will automatically retract when pressure is released.
 
 ### 1.88 inch, 3in core tape
 
@@ -806,6 +809,9 @@ Defines how support for programming languages is added to editors like VS Code. 
 [https://en.wikipedia.org/wiki/Language_Server_Protocol]
 
 
+### Debug Adapter Protocol 
+
+This is what most IDE debuggers actually use to talk to the debugger process.
 
 ## Cordage 
 
@@ -957,11 +963,12 @@ Machines tend to be powered by AA batteries and 9v/12v adapters, but this is fai
 
 ### P12/Letratag 
 
+I would avoid these.
+
 They are available in fade resistant "thermal transfer", which is very different from just "thermal".
 
 Unfortunately, the majority of tapes for this type are not thermal transfer, including some that are sold as if they are.
 
-I would avoid these.
 
 ## Misc Materials 
 
@@ -1177,7 +1184,15 @@ Not quite essential, but convenient.
 
 ### Utility Knife 
 
-Avoid designs that require using these on anything tougher than cardboard if possible, because of difficulty in controlling them. They are banned in some workplaces because accidents are just that common.
+Usually these are banned in some workplaces because accidents are just that common, but there are a few that automatically retract if losing contact with what they are cutting, even if you hold down the trigger.
+
+Most of these use a squeeze trigger instead of a slide to extend the blade, making them not ideal for keeping in a pocket while you work, but Crescent does make a (slightly bulky) slide one.
+
+To my knowledge, the only two sub ones that are easy to buy, and don't cost more than regular knives, are the Crescent and the Nova.
+
+## Craft Knife/#11
+
+Retractable ones with adjustable blade depth will make certain types of injuries less likely, but smart auto retract versions do not exist like they do for full size utility knives.
 
 
 ### Measuring Tape
