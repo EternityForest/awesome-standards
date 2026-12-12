@@ -184,15 +184,22 @@ The standard varies by country, but they are definitely common!
 
 ### A4/Letter
 
+### Filofax Personal
+
+Often sold as A6, but they are not A6.  They are however, pretty clearly more common than A6, and arguably the "most standard" for personal notetaking binders.
 
 ### A5
 
 This size is great because it is close to half a US letter, and binders are widely available.  
 
+It has the advantage of being unambiguous, there doesn't seem to be another size erroneously sold as "A5".
 
 ### A6
 
-Watch out with this one, filofax personal size are sometimes called A6, but they are not the same
+Watch out with this one, filofax personal size are sometimes called A6, but they are not the same.  Real A6 does not seem to be a popular standard 😂🎊
+
+
+
 
 ### Golf Pencils
 
@@ -961,7 +968,7 @@ There do seem to be a few clone label makers, like those from VolenGo, that can 
 Machines tend to be powered by AA batteries and 9v/12v adapters, but this is fairly common. Given the highly random infrequent use, LSD NiMh may be a good choice here.
 
 
-### P12/Letratag 
+### P12/Letratag (avoid)
 
 I would avoid these.
 
@@ -1253,6 +1260,8 @@ T600 USB-C versions or the very similar RT45P(which works with normal loose AA N
 
 
 ## Excluded Items
+
+
 
 ### Super Glue
 
